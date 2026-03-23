@@ -13,6 +13,7 @@ const translations = {
         hero_value: 'Software Engineer. I build real-world apps: system tools, data-driven software, desktop & mobile projects.',
         hero_view_github: 'View GitHub',
         hero_contact: 'Contact',
+        hero_download_cv: 'Download CV',
         hero_location: 'Location',
         hero_location_value: 'Northern Cyprus Famagusta / Turkey Samsun',
         hero_open_to: 'Open to',
@@ -70,6 +71,7 @@ const translations = {
         hero_value: 'Yazılım Mühendisi. Gerçek dünya uygulamaları inşa ediyorum: sistem araçları, veri odaklı yazılım, masaüstü ve mobil projeler.',
         hero_view_github: 'GitHub\'ı Aç',
         hero_contact: 'İletişim',
+        hero_download_cv: 'CV İndir',
         hero_location: 'Konum',
         hero_location_value: 'Kuzey Kıbrıs Gazimağusa / Türkiye Samsun',
         hero_open_to: 'Açık',
@@ -249,6 +251,13 @@ function updatePageTranslations() {
     
     const contactBtn = document.querySelector('.btn-secondary');
     if (contactBtn) contactBtn.textContent = t('hero_contact');
+    
+    const cvButtons = document.querySelectorAll('.btn-secondary');
+    cvButtons.forEach(btn => {
+        if (btn.href && btn.href.includes('TamerAkipek_Cv.pdf')) {
+            btn.textContent = t('hero_download_cv');
+        }
+    });
     
     // Statusbar
     const statusbarLabels = document.querySelectorAll('.statusbar-label');
@@ -801,7 +810,7 @@ const projects = [
         description: "30 SQL projects designed to master SQL concepts through real-world use cases.",
         language: "SQL",
         category: "Database",
-        linkedin: "urn:li:ugcPost:7363620747199619072",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_sql-oracle-plsql-activity-7363620747199619072-CWqt/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/30Day-30Sql-Project",
         icon: "assets/icon/30sql.png",
         screenshots: ["30sql.png"]
@@ -811,7 +820,7 @@ const projects = [
         description: "82 beginner-friendly C programming projects.",
         language: "C",
         category: "Learning",
-        linkedin: "urn:li:share:7355646025136541698",
+        linkedin: "https://www.linkedin.com/embed/feed/update/urn:li:share:7355646025136541698",
         github: "https://github.com/Tamerefe/82-C-Project",
         icon: "assets/icon/82c.png",
         screenshots: ["82c.png"]
@@ -821,7 +830,7 @@ const projects = [
         description: "Arduino experiments and embedded systems projects.",
         language: "C++",
         category: "Embedded",
-        linkedin: "urn:li:ugcPost:7358444319344627712",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_30gaesnde30proje-arduino-stem-activity-7358444319344627712-7FIs?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/ArdunioCodes",
         icon: "assets/icon/arduino.png",
         screenshots: ["Arduniocodes.png"]
@@ -831,7 +840,7 @@ const projects = [
         description: "Modern income/expense tracking desktop app with PyQt.",
         language: "Python",
         category: "Desktop",
-        linkedin: "urn:li:ugcPost:7370189654676914177",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_python-pyqt5-desktopapp-activity-7370189654676914177-toS-?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/AzGelir",
         icon: "assets/icon/azgelir.png",
         screenshots: ["Azgelir.png"]
@@ -841,7 +850,7 @@ const projects = [
         description: "Car sales website template in modern automotive style.",
         language: "CSS",
         category: "Web",
-        linkedin: "urn:li:ugcPost:7364230751397027843",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_nodejs-express-javascript-activity-7364230751397027843-LmP8?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/CarzMella",
         icon: "assets/icon/carzmella.png",
         screenshots: ["Carzmella.png"]
@@ -851,7 +860,7 @@ const projects = [
         description: "Probability-based casino games collection.",
         language: "Python",
         category: "Games",
-        linkedin: "urn:li:ugcPost:7357810540372496384",
+        linkedin: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7357810540372496384",
         github: "https://github.com/Tamerefe/CasinoGames",
         icon: "assets/icon/casinogames.png",
         screenshots: ["CasinoGames.png"]
@@ -861,7 +870,7 @@ const projects = [
         description: "Windows system monitoring and analytics desktop application.",
         language: "Python",
         category: "Tools",
-        linkedin: "urn:li:ugcPost:7423762345274990592",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_python-systemmonitoring-windows-activity-7423762345274990592-wFpf?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/Checktifly",
         icon: "assets/icon/checktifly.png",
         screenshots: ["Checktifly.png"]
@@ -871,7 +880,7 @@ const projects = [
         description: "Vehicle rental and sales management terminal application.",
         language: "C",
         category: "Desktop",
-        linkedin: "urn:li:ugcPost:7356998286651625472",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_araaexgalerisi-kiralamasistemi-yazaftlaftmgeliagntirme-activity-7356998286651625472-oBzE?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/Driveva",
         icon: "assets/icon/driveva.png",
         screenshots: ["driveva.png"]
@@ -881,7 +890,7 @@ const projects = [
         description: "Counter-Strike 2 weapon balance simulation engine.",
         language: "Ruby",
         category: "Games",
-        linkedin: "urn:li:ugcPost:7362820532100104192",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_30gaesnde30proje-18of30-gamedev-activity-7362820532100104192-5DuI?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/FireSync",
         icon: "assets/icon/firesync.png",
         screenshots: ["firesync.png"]
@@ -891,7 +900,7 @@ const projects = [
         description: "Gaming-themed website template.",
         language: "EJS",
         category: "Web",
-        linkedin: "urn:li:ugcPost:7356344878827462659",
+        linkedin: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7356344878827462659",
         github: "https://github.com/Tamerefe/GameTrailTales",
         icon: "🎮",
         screenshots: ["gametales.png"]
@@ -901,7 +910,7 @@ const projects = [
         description: "76 Java programming exercises and algorithm problems.",
         language: "Java",
         category: "Learning",
-        linkedin: "urn:li:share:7361437457906647042",
+        linkedin: "https://www.linkedin.com/embed/feed/update/urn:li:share:7361437457906647042",
         github: "https://github.com/Tamerefe/Java-76questions",
         icon: "assets/icon/java-76.png",
         screenshots: ["Java76.png"]
@@ -911,7 +920,7 @@ const projects = [
         description: "LAN multiplayer browser game platform for local network parties.",
         language: "Python",
         category: "Games",
-        linkedin: "urn:li:ugcPost:7422992542792605696",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_python-websocket-gamedev-activity-7422992542792605696-KzzP?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/K-LAN",
         icon: "assets/icon/kkmlan.png",
         screenshots: ["Klan.png"]
@@ -921,7 +930,7 @@ const projects = [
         description: "Medical blood test analyzer reading PDFs and detecting critical values.",
         language: "Python",
         category: "AI",
-        linkedin: "urn:li:ugcPost:7350439906332090368",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_yapayzeka-saafblaftkteknolojisi-python-activity-7350439906332090368-Ob2j?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/KanTahlil",
         icon: "assets/icon/kantahlil.png",
         screenshots: ["Kantahlil.png"]
@@ -931,7 +940,7 @@ const projects = [
         description: "Chrome extension expanding shortened links with instant previews.",
         language: "JavaScript",
         category: "Web",
-        linkedin: "urn:li:ugcPost:7370880244028948480",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_chromeextension-websecurity-safebrowsing-activity-7370880244028948480-rJCs?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/LnkJump",
         icon: "assets/icon/lnkjump.png",
         screenshots: ["Lnkjump.png"]
@@ -941,7 +950,7 @@ const projects = [
         description: "Text-based adventure game set in a mysterious forest.",
         language: "Java",
         category: "Games",
-        linkedin: "urn:li:ugcPost:7359258959397953536",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_gamedevelopment-java-textbasedgames-activity-7359258959397953536-pq3u?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/LostlyMemories",
         icon: "assets/icon/lostlymemories.png",
         screenshots: ["lostlymemories.png"]
@@ -951,7 +960,7 @@ const projects = [
         description: "Long-term creative web project.",
         language: "HTML",
         category: "Web",
-        linkedin: "urn:li:ugcPost:7365666574168428545",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_de%C4%9Ferli-ba%C4%9Flant%C4%B1lar%C4%B1m-30-g%C3%BCnde-30-proje-activity-7365666574168428545-D_Su?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/Mpalmun",
         icon: "assets/icon/Mpal.png",
         screenshots: ["Mpalmun.png"]
@@ -961,7 +970,7 @@ const projects = [
         description: "Discord and chat bot automation suite.",
         language: "JavaScript",
         category: "Web",
-        linkedin: "urn:li:ugcPost:7354128042509697025",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_30gaesnde30proje-6of30-botgeliagntirme-activity-7354128042509697025-U-zT?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/MyBots",
         icon: "assets/icon/mybots.png",
         screenshots: ["Mybots.png"]
@@ -971,7 +980,7 @@ const projects = [
         description: "Cybersecurity scripts for network testing and vulnerability analysis.",
         language: "Python",
         category: "Tools",
-        linkedin: "urn:li:share:7359980353983246336",
+        linkedin: "https://www.linkedin.com/embed/feed/update/urn:li:share:7359980353983246336",
         github: "https://github.com/Tamerefe/MyHackerFiles",
         icon: "assets/icon/myhacker.png",
         screenshots: ["Myhackerfiles.png"]
@@ -981,7 +990,7 @@ const projects = [
         description: "AI-powered food and drink pairing recommendation system.",
         language: "HTML",
         category: "AI",
-        linkedin: "urn:li:ugcPost:7422339106023821312",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_softwaredevelopment-python-flask-activity-7422339106023821312-ByyV?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/NeYenir",
         icon: "assets/icon/neyenir.png",
         screenshots: ["Neyenir.png"]
@@ -991,7 +1000,7 @@ const projects = [
         description: "Retro handheld console simulator with classic games.",
         language: "Python",
         category: "Games",
-        linkedin: "urn:li:ugcPost:7353486449666654208",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_30gaesnde30proje-5of30-python-activity-7353486449666654208-aGk5?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/NostalgiKit",
         icon: "assets/icon/nostalgi.png",
         screenshots: ["nostalgi.png"]
@@ -1001,7 +1010,7 @@ const projects = [
         description: "Creative coding experiments from The Coding Train.",
         language: "Processing",
         category: "Creative",
-        linkedin: "urn:li:ugcPost:7366509317492998144",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_de%C4%9Ferli-ba%C4%9Flant%C4%B1lar%C4%B1m-30-g%C3%BCnde-30-proje-activity-7366509317492998144-mvug?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/Processing",
         icon: "assets/icon/processing.png",
         screenshots: ["Processing.png"]
@@ -1011,7 +1020,7 @@ const projects = [
         description: "Modular Python city simulation projects.",
         language: "Python",
         category: "Simulation",
-        linkedin: "urn:li:ugcPost:7354925535061254144",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_simulation-citysimulation-lifesimulator-activity-7354925535061254144-XrGq?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/PythonCity",
         icon: "assets/icon/pythoncity.png",
         screenshots: ["pythoncity.png"]
@@ -1021,7 +1030,7 @@ const projects = [
         description: "Software protection and reverse engineering learning project.",
         language: "Python",
         category: "Tools",
-        linkedin: "urn:li:ugcPost:7365013345294319616",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_de%C4%9Ferli-ba%C4%9Flant%C4%B1lar%C4%B1m-30-g%C3%BCnde-30-proje-activity-7365013345294319616-wCsz?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/TersineMuhendislik",
         icon: "assets/icon/tersinemuhendislik.png",
         screenshots: ["Tersinemühendislik.png"]
@@ -1031,7 +1040,7 @@ const projects = [
         description: "Traffic safety education platform project.",
         language: "JavaScript",
         category: "Web",
-        linkedin: "urn:li:ugcPost:7426571969715859456",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_webdevelopment-javascript-trafficsafety-activity-7426571969715859456-1trZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/TraffiVid",
         icon: "assets/icon/traffivid.png",
         screenshots: ["TraffiVid.png"]
@@ -1041,7 +1050,7 @@ const projects = [
         description: "Election prediction and data simulation system.",
         language: "Python",
         category: "Data",
-        linkedin: "urn:li:ugcPost:7360725219096817664",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_datascience-machinelearning-python-activity-7360725219096817664-oahx?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/TurkeyElectionGenerator",
         icon: "assets/icon/turkeyelection.png",
         screenshots: ["Turkeyelection.png"]
@@ -1051,7 +1060,7 @@ const projects = [
         description: "Startup landing page.",
         language: "PHP",
         category: "Web",
-        linkedin: "urn:li:ugcPost:7369335156437983233",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_edtech-alternativeeducation-webdevelopment-activity-7369335156437983233-I8cy?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/Unschooledd",
         icon: "assets/icon/unschooledd.png",
         screenshots: ["Unschooledd.png"]
@@ -1061,7 +1070,7 @@ const projects = [
         description: "Financial analysis and stock market data tools.",
         language: "Python",
         category: "Data",
-        linkedin: "urn:li:ugcPost:7362162740469063680",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_30gaesnde30proje-17of30-fintech-activity-7362162740469063680-wOnd?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/ValueVault",
         icon: "assets/icon/valuevault.png",
         screenshots: ["Valuevault.png"]
@@ -1071,7 +1080,7 @@ const projects = [
         description: "AI-powered food recommendation system with real-time suggestions.",
         language: "Python",
         category: "AI",
-        linkedin: "urn:li:ugcPost:7351161621655785472",
+        linkedin: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7351161621655785472",
         github: "https://github.com/Tamerefe/Yemezler",
         icon: "assets/icon/yemezler.png",
         screenshots: ["Yemezler.png"]
@@ -1081,7 +1090,7 @@ const projects = [
         description: "Agricultural weather monitoring and prediction application.",
         language: "JavaScript",
         category: "Web",
-        linkedin: "urn:li:ugcPost:7351914469062500353",
+        linkedin: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7351914469062500353",
         github: "https://github.com/Tamerefe/Weather_Forecast_System_for_Agriculture",
         icon: "assets/icon/farmweather.png",
         screenshots: ["farmweather.png"]
@@ -1091,7 +1100,7 @@ const projects = [
         description: "Interactive FIFA World Cup 2026 tournament simulation and statistics.",
         language: "Python",
         category: "Games",
-        linkedin: "urn:li:ugcPost:7401357248318525440",
+        linkedin: "https://www.linkedin.com/posts/tamerakipek_fifaworldcup-worldcup2026-fifa2026-activity-7401357248318525440-bb3a?utm_source=share&utm_medium=member_desktop&rcm=ACoAADTG4GsBYXtoh5w0GB_V5RWQKyTTfw55jyI",
         github: "https://github.com/Tamerefe/World_Cup_Draw_Simulation_2026",
         icon: "assets/icon/fifa.png",
         screenshots: ["Fifa.png"]
@@ -1196,8 +1205,8 @@ function openLinkedInModal(linkedInId) {
     const currentProject = projects.find(p => p.linkedin === linkedInId);
     const projectIndex = projects.indexOf(currentProject);
     
-    // Create LinkedIn post URL from the URN
-    const linkedInUrl = `https://www.linkedin.com/feed/update/${linkedInId}`;
+    // Use the LinkedIn URL directly
+    const linkedInUrl = linkedInId;
     
     // Get random 1-3 screenshots for this project
     const screenshots = getRandomScreenshots(projectIndex);
