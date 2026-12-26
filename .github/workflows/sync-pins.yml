@@ -1,0 +1,64 @@
+name: Sync GitHub pins
+
+on:
+  schedule:
+    - cron: '13 6 * * 1' # Monday, 06:13 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-pins
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public pinned repositories in profile order
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api graphql -f query='
+            query {
+              user(login: "Tamerefe") {
+                pinnedItems(first: 6, types: [REPOSITORY]) {
+                  nodes {
+                    ... on Repository {
+                      nameWithOwner
+                      visibility
+                      description
+                      primaryLanguage { name }
+                    }
+                  }
+                }
+              }
+            }' > "$RUNNER_TEMP/response.json"
+          jq -e '
+            .data.user.pinnedItems.nodes |
+            if type != "array" or any(.[]; .nameWithOwner == null)
+            then error("Incomplete GitHub response")
+            else map(select(.visibility == "PUBLIC") |
+              {repo: .nameWithOwner, description, language: .primaryLanguage.name})
+            end
+          ' "$RUNNER_TEMP/response.json" > "$RUNNER_TEMP/pins.json"
+      - name: Publish only when the list or metadata changes
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code origin refs/heads/portfolio-pins; then
+            git fetch --depth=1 origin refs/heads/portfolio-pins
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan portfolio-pins
+          fi
+          cp "$RUNNER_TEMP/pins.json" pins.json
+          git add pins.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync public GitHub pins'
+          git push origin HEAD:refs/heads/portfolio-pins
