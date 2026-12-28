@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "Tamerefe/TurkeyElectionGenerator",
+    "description": "This system, developed using 5 different technologies for 5 different election periods from 2015 to 2024, is one of the most comprehensive Turkish election analyses in terms of both data science and machine learning.",
+    "language": "Python"
+  },
+  {
+    "repo": "Tamerefe/Weather_Forecast_System_for_Agriculture",
+    "description": "FarmWeatherApp is a mobile application developed to help farmers manage their crops more efficiently. The application offers features such as weather forecasts, harvest planning with an interactive calendar, crop management tools, alternative crop suggestions and daily recommendations.",
+    "language": "Dart"
+  },
+  {
+    "repo": "Tamerefe/NeYenir",
+    "description": "Modern, kapsamlı bir yapay zeka ve gurme uzmanı destekli yemek-alkol eşleştirme sistemi. Bu sistem, hem AI algoritmaları hem de dünya çapında ünlü şeflerin önerileriyle yemeklerinize mükemmel içecek önerileri sunar.",
+    "language": "Python"
+  },
+  {
+    "repo": "Tamerefe/K-LAN",
+    "description": "LAN Multiplayer Game Platform - Play party games with friends on your local network!  Browser-based multiplayer games for LAN parties. No internet required, just WiFi. One person hosts, everyone joins from their browser. ",
+    "language": "Python"
+  },
+  {
+    "repo": "Tamerefe/leetcode-my-solutions",
+    "description": "A curated collection of my manually implemented LeetCode solutions, organized with clean structure, clear explanations, and time–space complexity analysis to demonstrate problem-solving skills and coding discipline.",
+    "language": "Python"
+  },
+  {
+    "repo": "Tamerefe/PixelMagic",
+    "description": "Make every day special — a browser extension for Chrome, Edge & Firefox that decorates the web for holidays and special days: snow at Christmas, fireworks at New Year, flags on national days. Private, lightweight and never in your way",
+    "language": "TypeScript"
+  }
+]
